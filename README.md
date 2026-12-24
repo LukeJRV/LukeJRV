@@ -23,9 +23,10 @@
 ---
 
 **Software Developer**  
-- 📚 Studying BSc in Computing & IT with Electronic Engineering.  
-- 💻 Bootcamp Graduate | JavaScript, HTML, CSS, Python, GitHub, React, C#, Node.js.  
-- 🌟 Passionate about creating user-friendly innovative software.
+- 🎓 Open University BSc Computing & IT (50% complete — TM111/TM112)
+- 💻 Level 3 Software Developer Diploma (Althaus Digital) | HTML, CSS, JavaScript, Python, SQL & Git
+- 🛠️ Building **Stock Audit Desk** (SQL, REST APIs & automated testing)
+- 🛡️ Detail-oriented & calm under pressure (Retail Ops & QA/Support mindset)
 
 ---
 

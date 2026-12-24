@@ -23,7 +23,7 @@
 ---
 
 **Software Developer**  
-- 🎓 Open University BSc Computing & IT (50% complete — TM111/TM112)
+- 🎓 Open University BSc Computing & IT (50% complete)
 - 💻 Level 3 Software Developer Diploma (Althaus Digital) | HTML, CSS, JavaScript, Python, SQL & Git
 - 🛠️ Building **Stock Audit Desk** (SQL, REST APIs & automated testing)
 - 🛡️ Detail-oriented & calm under pressure (Retail Ops & QA/Support mindset)

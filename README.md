@@ -65,7 +65,7 @@
 ---
 
 ### 🎓 Currently Learning:
-✦ 📘 REACT / C#
+✦ 📘 SQL, REST APIs & Automated Testing (while building Stock Audit Desk)
 
 ---
 
